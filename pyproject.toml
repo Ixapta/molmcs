@@ -1,0 +1,33 @@
+[project]
+name = "molmcs"
+version = "0.1.0"
+description = "Bit-parallel SIMD exact chemical Maximum Common Substructure and atom mapping engine with C++20 AVX2/BMI2/AVX-512/NEON kernels and drop-in rdFMCS/rdRascalMCES parity"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta" }]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+    "numpy>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/molmcs"
+Repository = "https://github.com/Ixapta/molmcs"
+Issues = "https://github.com/Ixapta/molmcs/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
